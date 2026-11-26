@@ -1,7 +1,7 @@
 # Finding a Shared Motif
 
 ## OVERVIEW
-This program finds a **longest common substring** (shared motif) of a collection of DNA strings given in FASTA format.
+This program finds a longest common substring (shared motif) of a collection of DNA strings given in FASTA format.
 It is a solution to the **"Finding a Shared Motif"** Rosalind problem **(ID: LCSM)**. The tool is simple, efficient, and ideal for practicing sets, binary search, and file handling in Python.
 
 ---
