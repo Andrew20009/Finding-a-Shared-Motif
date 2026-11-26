@@ -48,18 +48,6 @@ AC
    - This works because if a common substring of length `L` exists, its first `L-1` letters are common too
 5. Prints the longest common substring found
 
-**Worked example** (shortest sequence = `ATACA`, lengths 1 to 5):
-```
-L = 3: ATACA → {ATA, TAC, ACA}
-       ∩ GATTACA → {TAC, ACA}
-       ∩ TAGACCA → {}             ✗ try shorter
-L = 1: {A, C, T} common            ✓ try longer
-L = 2: ATACA → {AT, TA, AC, CA}
-       ∩ GATTACA → {AT, TA, AC, CA}
-       ∩ TAGACCA → {TA, AC, CA}   ✓ try longer
-Search ends → longest length is 2 → print AC
-```
-
 ---
 
 ## TECHNOLOGIES USED
