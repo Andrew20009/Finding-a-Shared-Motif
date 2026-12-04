@@ -40,7 +40,7 @@ Thumbs.db
 
 # Rosalind txt files
 *.txt
-!rosalind_prtm.txt
+!rosalind_lcsm.txt
 
 # Extra
 *.log
